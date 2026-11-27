@@ -115,13 +115,15 @@
   // Curated list. `site` is the live page and `preview` a screenshot of it, in previews/.
   const GROUPS = [
     { id: 'matematicas', title: { es: 'Matemáticas', en: 'Mathematics' },
-      blurb: { es: 'Geometría diferencial y sistemas dinámicos, como algo que se puede mirar y tocar.', en: 'Differential geometry and dynamical systems, as something you can look at and touch.' }, repos: [
+      blurb: { es: 'Geometría diferencial, topología y sistemas dinámicos, como algo que se puede mirar y tocar.', en: 'Differential geometry, topology and dynamical systems, as something you can look at and touch.' }, repos: [
       { name: 'diff-geo', title: { es: 'Geometría diferencial interactiva', en: 'Interactive differential geometry' }, featured: true,
         site: 'https://extantword.github.io/diff-geo/', preview: 'previews/diff-geo.webp' },
       { name: 'interactive-diff-geo', title: { es: 'Superficies regulares', en: 'Regular surfaces' }, featured: true,
         site: 'https://extantword.github.io/interactive-diff-geo/', preview: 'previews/interactive-diff-geo.webp' },
       { name: 'sandbox', title: { es: 'Sandbox', en: 'Sandbox' }, featured: true,
         site: 'https://extantword.github.io/sandbox/', preview: 'previews/sandbox.webp' },
+      { name: 'geometria-topologia', title: { es: 'Geometría y topología', en: 'Geometry and topology' }, featured: true,
+        site: 'https://extantword.github.io/geometria-topologia/', preview: 'previews/geometria-topologia.webp' },
     ]},
     { id: 'aprendizaje', title: { es: 'Aprendizaje automático', en: 'Machine learning' },
       blurb: { es: 'Redes neuronales, su espacio latente y el semillero AtarraIA.', en: 'Neural networks, their latent space and the AtarraIA research group.' }, repos: [
@@ -136,7 +138,7 @@
 
   // Snapshot from the GitHub API (language, last push); refreshed live below.
   const META = {
-    'diff-geo': ['TypeScript', '2026'], 'interactive-diff-geo': ['HTML', '2026'], 'sandbox': ['HTML', '2026'],
+    'diff-geo': ['TypeScript', '2026'], 'interactive-diff-geo': ['HTML', '2026'], 'sandbox': ['HTML', '2026'], 'geometria-topologia': ['JavaScript', '2026'],
     'activation-space-projections': ['HTML', '2026'], 'AtarraIA.github.io/tree/main/feature-visualization-playground': ['HTML', '2026'], 'AtarraIA.github.io': ['HTML', '2026'],
   };
 
