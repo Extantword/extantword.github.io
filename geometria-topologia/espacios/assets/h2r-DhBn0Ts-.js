@@ -1,0 +1,1 @@
+import"./shell-CfO8M3GL.js";/* empty css            */import{t as e}from"./product-DCdaKt56.js";e({kappa:-1,p:5,q:4,radius:4.5,floors:9,floorHeight:.9,scale:2.5,title:`pentágonos`});
